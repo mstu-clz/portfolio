@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malte — Portfolio Maschinenbau und Automatisierung</title>
+  <meta name="description" content="Portfolio von Malte: Ausbildung zum staatlich geprüften Techniker im Maschinenbau, Fachrichtung Automatisierung. Projekte von der Mechanik bis zur Steuerung.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-name">Malte</span>
+        <span class="brand-role">Techniker · Maschinenbau · Automatisierung</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="index.html" aria-current="page">Start</a>
+        <a href="#retrofit">Projekte</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="impressum.html">Impressum</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt" class="wrap">
+    <section class="hero">
+      <p class="kicker">Portfolio</p>
+      <h1>Von der Mechanik zur Steuerung</h1>
+      <p class="lead">Ich mache meine Ausbildung zum staatlich geprüften Techniker im Maschinenbau mit der Fachrichtung Automatisierung. In meinen privaten Projekten entwickle ich Antriebe und Schnittstellen für Werkzeugmaschinen und programmiere, teilweise mit Unterstützung durch KI, eigene Webanwendungen.</p>
+      <p class="term-line">&gt; Ausbildung · Maschinenbau · Automatisierung · eigene Projekte</p>
+    </section>
+
+    <section class="section" id="retrofit">
+      <h2>Retrofit &amp; Embedded</h2>
+      <div class="card-grid">
+        <a class="card" href="projekte/deckel-adapter.html">
+          <span class="badge">Im Einsatz gezeigt</span>
+          <h3>WLAN-zu-RS232-Adapter für Deckel LSV2</h3>
+          <p>ESP32-Adapter für Fräsmaschinen mit Deckel-Steuerung. Verbindet die serielle Schnittstelle (LSV2) mit dem WLAN; NC-Programme werden über eine eigene Weboberfläche von der SD-Karte an die Maschine übertragen.</p>
+          <span class="card-meta">Deckel Dialog 11 · ESP32 · DNC</span>
+        </a>
+        <a class="card" href="projekte/elektronischer-vorschub.html">
+          <span class="badge badge-progress">Prototyp</span>
+          <h3>Elektronischer Vorschub für eine konventionelle Drehmaschine</h3>
+          <p>Prototyp zur Vorschubsteuerung per Schalter, ohne die Maschine zur CNC umzubauen. Arduino Mega, Schrittmotoren und AccelStepper; Vorschubrate per Drehencoder, Richtung per Kippschalter.</p>
+          <span class="card-meta">Arduino Mega · AccelStepper · NEMA 17</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="konstruktion">
+      <h2>Maschinenbau &amp; Konstruktion</h2>
+      <div class="card-grid">
+        <a class="card" href="projekte/plasmatisch.html">
+          <span class="badge badge-progress">In Arbeit</span>
+          <h3>3D-Plasmatisch</h3>
+          <p>Geplanter dreiachsiger Tisch zur Führung eines Plasmabrenners. Schneidbereich 1100 × 1100 mm, ausgelegt auf runde Teile mit 1000 mm Durchmesser. Stand: CAD-Konstruktion.</p>
+          <span class="card-meta">Konstruktion · 1100 × 1100 mm</span>
+        </a>
+        <a class="card" href="projekte/zahnrad-designer.html">
+          <span class="badge badge-ai">KI-gestützt</span>
+          <h3>Evolventen-Zahnrad-Designer</h3>
+          <p>Webanwendung zum Entwurf von Zahnrädern mit Evolventenverzahnung und anschließendem Export. Verbindet Kenntnisse aus dem Maschinenbau mit eigener Softwareentwicklung.</p>
+          <span class="card-meta">Evolventenverzahnung · Export</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="software">
+      <h2>Software &amp; KI</h2>
+      <div class="card-grid">
+        <a class="card" href="projekte/usecrea.html">
+          <span class="badge">Live</span>
+          <h3>USECREA</h3>
+          <p>Dauerhaftes Projektgedächtnis für KI-Agenten und Entwickler. Entscheidungen, Aufgaben, Testergebnisse, Datensätze und Dateien an einem Ort; Zugriff über einen MCP-Server.</p>
+          <span class="card-meta">usecrea.com · MCP-Server</span>
+        </a>
+        <a class="card" href="projekte/schriftspur.html">
+          <span class="badge badge-ai">KI-gestützt · Live</span>
+          <h3>Schriftspur</h3>
+          <p>Webanwendung zum Üben der Handschrift. Buchstaben und Zahlen aus acht Schriften nachzeichnen; bewertet werden Abdeckung der Vorlage und Genauigkeit der Striche.</p>
+          <span class="card-meta">schriftspur.clz-harz.de</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>Malte · Portfolio für Bewerbung und Dokumentation</span>
+      <span>
+        <a href="kontakt.html">Kontakt</a>
+        ·
+        <a href="impressum.html">Impressum</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
