@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elektronischer Vorschub — Malte</title>
+  <meta name="description" content="Prototyp eines elektronischen Vorschubs für eine konventionelle Drehmaschine mit Arduino Mega, Schrittmotoren und AccelStepper.">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt</a>
+  <header class="site-header no-print">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-name">Malte</span>
+        <span class="brand-role">Techniker · Maschinenbau · Automatisierung</span>
+      </a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="../index.html">Start</a>
+        <a href="../index.html#retrofit">Projekte</a>
+        <a href="../kontakt.html">Kontakt</a>
+        <a href="../impressum.html">Impressum</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt" class="wrap project-body">
+    <header class="page-head">
+      <p class="print-only print-banner">Malte · Portfolio · Retrofit &amp; Embedded</p>
+      <a class="back no-print" href="../index.html#retrofit">← Zurück zu den Projekten</a>
+      <p class="kicker">Retrofit &amp; Embedded</p>
+      <h1>Elektronischer Vorschub für eine konventionelle Drehmaschine</h1>
+      <p class="lead">Prototyp zur Vorschubsteuerung per Schalter, ohne die Maschine zu einer CNC-Maschine umzubauen.</p>
+      <p class="meta-row">
+        <span class="badge badge-progress">Prototyp</span>
+        <span class="badge badge-planned">Erweiterungen geplant</span>
+      </p>
+    </header>
+
+    <section class="block">
+      <h2>Ausgangsproblem</h2>
+      <p class="todo"><strong>TODO</strong> — Ausgangsproblem nach dem Interview ergänzen. Im Entwurf steht dazu noch kein eigener Text.</p>
+    </section>
+
+    <section class="block">
+      <h2>Ziel</h2>
+      <p>Den Vorschub einer konventionellen Drehmaschine per Schalter steuern, ohne die Maschine zu einer CNC-Maschine umzubauen.</p>
+    </section>
+
+    <section class="block">
+      <h2>Umsetzung / Technik</h2>
+      <p>Mit diesem Prototyp steuere ich den Vorschub einer konventionellen Drehmaschine per Schalter, ohne die Maschine zu einer CNC-Maschine umzubauen. Ein Drehencoder stellt die Vorschubrate ein, ein Kippschalter wählt Vorwärts, Rückwärts oder Stopp. Die Bewegungsrampen werden mit der Bibliothek AccelStepper erzeugt.</p>
+      <p>Das LCD-Display hat einen eigenen Arduino und ist über UART mit der Hauptsteuerung verbunden. So unterbrechen Aktualisierungen der Anzeige die Motorsteuerung nicht. Der modulare Aufbau ist für einen späteren Einsatz mit einem NEMA-34-Closed-Loop-Motor vorbereitet.</p>
+      <dl class="facts">
+        <dt>Steuerung und Antrieb</dt>
+        <dd>Arduino Mega 2560, Motortreiber TB6600, Schrittmotor NEMA 17</dd>
+        <dt>Bedienung</dt>
+        <dd>EC11-Drehencoder, Kippschalter, separates LCD-Modul</dd>
+        <dt>Software</dt>
+        <dd>AccelStepper für die Bewegungsrampen</dd>
+      </dl>
+      <div class="planned-list">
+        <strong>Geplant</strong> — laut Videobeschreibung noch nicht als umgesetzt beschrieben:
+        <ul>
+          <li>Strombasierte Endlagenerkennung mit INA228</li>
+          <li>Universelles Montagegehäuse</li>
+          <li>Autonomes Displaymodul</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Ergebnis</h2>
+      <p>Der Prototyp steuert den Vorschub per Drehencoder und Kippschalter. Die Anzeige läuft auf einem eigenen Arduino, damit Display-Aktualisierungen die Motorsteuerung nicht unterbrechen.</p>
+    </section>
+
+    <section class="block">
+      <h2>Stand &amp; eigene Einschätzung</h2>
+      <p><strong>Stand:</strong> Prototyp. Die genannten Erweiterungen (INA228-Endlagenerkennung, Montagegehäuse, autonomes Displaymodul) sind als geplant gekennzeichnet. Ob sie inzwischen umgesetzt sind, ist im Entwurf nicht bestätigt.</p>
+      <p class="todo"><strong>TODO</strong> — eigene Einschätzung nach dem Interview ergänzen, einschließlich der Gründe, warum das Projekt an diesem Stand steht.</p>
+    </section>
+
+    <section class="block">
+      <h2>Medien</h2>
+      <div class="media-grid">
+        <div class="media-slot">TODO — Foto des Prototyps ergänzen</div>
+        <div class="media-slot">TODO — Standbild oder lokale Videodatei ergänzen</div>
+      </div>
+      <p class="media-print-note">Medien: Fotos folgen; Video siehe Link unten.</p>
+    </section>
+
+    <section class="block">
+      <h2>Links</h2>
+      <ul class="link-list">
+        <li><a href="https://www.youtube.com/watch?v=OrkbZ_Nt51E">Video des elektronischen Vorschubs auf YouTube</a></li>
+        <li class="todo"><strong>TODO</strong> — GitHub-Repository ergänzen, falls veröffentlicht.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="wrap footer-inner">
+      <span>Malte · Portfolio für Bewerbung und Dokumentation</span>
+      <span>
+        <a href="../kontakt.html">Kontakt</a>
+        ·
+        <a href="../impressum.html">Impressum</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>
